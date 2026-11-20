@@ -1,5 +1,13 @@
 # The Network
 
+![Who holds the keys to your vote? Family-tree map of the company and lab connections, centered on Scott Leiendecker](images/company-connection-map-familytree.png)
+
+*Family-tree map from Morissa Benson's [Who Holds The Keys](https://moebenson.substack.com/p/who-holds-the-keys) (Nov 19, 2026).*
+
+![The timeline: how the names changed, 2000 to 2025](images/acquisition-timeline.png)
+
+*Acquisition timeline from Morissa Benson's [Who Holds The Keys](https://moebenson.substack.com/p/who-holds-the-keys) (Nov 19, 2026).*
+
 
 > **Shared lineage only.** This page is a timeline of acquisitions, trademarks, contracts, lab locations, and product names that appear in the public record. It does **not** claim that the companies below share owners, that they coordinated, or that anyone used this lineage to change a vote. Where ownership is separate, that is stated. 2026 figures are unofficial unless a cited official source says otherwise.
 
