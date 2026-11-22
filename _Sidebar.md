@@ -12,4 +12,4 @@
 
 - [Cedar Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
 
-*2026 figures unofficial, not SOS-certified. "Hypothesis" applies only to USB batch-acceptance overrides, ghost voters, and cloud number swaps.*
+*2026 figures unofficial, not SOS-certified. "Hypothesis" applies only to USB batch-acceptance overrides, absentee batch chain-of-custody gap, ghost voters fed with real voter data, and cloud-layer number swaps.*
