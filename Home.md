@@ -16,6 +16,7 @@ Method and framing are from Morissa Benson, drawn from her public Substack and f
 4. [Europe Parallel](Europe-Parallel) — the UK Electoral Commission breach (unpatched Exchange / ProxyShell), stated as verified fact with primary sources; the November 2026 Patch Tuesday, Microsoft outage, and FAA ground stop
 5. [CVR Method](CVR-Method) — Nebraska public-records and canvass statutes (§§ 84-712, 84-712.01, 32-1031, 32-1032), Attorney General disposition letters, the ES&S CVR archive option, test-deck and manifest-to-CVR checks
 6. [EO 14399](EO-14399) — the March 31, 2026 executive order section by section, the June 8 DHS memo, the Federal Ballot Mail Portal timeline, the Talwani injunctions, and the public statements that followed
+7. [Resources](Resources) — shareable graphics of Democratic vote change from 2022 to 2026, statewide and for the top ten counties in Texas, Iowa, and Nebraska
 
 ## Nebraska companion
 
@@ -37,4 +38,4 @@ These pages summarize and source the research. They do not replace the original 
 Documented facts (a statute, a contract, a court filing, a vendor procedure manual, an examiner's report, an official reprimand) are linked. Inferences from those facts are labeled as hypothesis or as Benson's read of the record. A complete paper trail is not the same thing as proof that any vote was changed.
 
 ---
-**Related pages:** [Home](Home) · [Hypothesis](Hypothesis) · [The Network](The-Network) · [Microsoft Stack and USB Updates](Microsoft-Stack-and-USB-Updates) · [Europe Parallel](Europe-Parallel) · [CVR Method](CVR-Method) · [EO 14399](EO-14399) · [Cedar Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
+**Related pages:** [Home](Home) · [Resources](Resources) · [Hypothesis](Hypothesis) · [The Network](The-Network) · [Microsoft Stack and USB Updates](Microsoft-Stack-and-USB-Updates) · [Europe Parallel](Europe-Parallel) · [CVR Method](CVR-Method) · [EO 14399](EO-14399) · [Cedar Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)

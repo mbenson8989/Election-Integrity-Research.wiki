@@ -7,6 +7,7 @@
 - [Europe Parallel](Europe-Parallel)
 - [CVR Method](CVR-Method)
 - [EO 14399](EO-14399)
+- [Resources](Resources)
 
 **Nebraska ΔG wiki**
 
