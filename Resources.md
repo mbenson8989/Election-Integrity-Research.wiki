@@ -4,7 +4,7 @@ These graphics are free to download and share. 2026 figures are unofficial unles
 
 ## Statewide Democratic vote change, 2022 vs 2026
 
-Each graphic compares one state's Democratic vote total in 2022 with its Democratic vote total in 2026. The contest is the governor's race except where a caption says otherwise. The twelve states are ordered from the largest percent increase to the smallest (South Dakota is a decrease).
+Each graphic compares one state's Democratic vote total in 2022 with its Democratic vote total in 2026. The contest is the governor's race except where a caption says otherwise. The twenty-one states are ordered from the largest percent increase to the smallest (South Dakota is a decrease). Illinois is not included: its 2026 county table covers 80 of 102 counties, and a complete statewide Democratic total was not available.
 
 ### Christmas edition
 
@@ -14,47 +14,83 @@ Red is 2022; green is 2026.
 
 Iowa. Democratic votes for governor, 2022 vs 2026: 482,950 to 759,570, a 57.3% increase. 2026 figures unofficial.
 
-[![Louisiana. Democratic votes for U.S. Senate, 2022 vs 2026: 481,065 to 720,516, a 49.8% increase. The 2022 total combines five Democratic candidates. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/02_Louisiana.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/02_Louisiana.png)
+[![Ohio. Democratic votes for governor, 2022 vs 2026: 1,545,489 to 2,404,178, a 55.6% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/02_Ohio.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/02_Ohio.png)
+
+Ohio. Democratic votes for governor, 2022 vs 2026: 1,545,489 to 2,404,178, a 55.6% increase. 2026 figures unofficial.
+
+[![Louisiana. Democratic votes for U.S. Senate, 2022 vs 2026: 481,065 to 720,516, a 49.8% increase. The 2022 total combines five Democratic candidates. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/03_Louisiana.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/03_Louisiana.png)
 
 Louisiana. Democratic votes for U.S. Senate, 2022 vs 2026: 481,065 to 720,516, a 49.8% increase. The 2022 total combines five Democratic candidates. 2026 figures unofficial.
 
-[![North Carolina. Democratic votes for U.S. Senate, 2022 vs 2026: 1,784,049 to 2,480,636, a 39.0% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/03_North_Carolina.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/03_North_Carolina.png)
+[![Texas. Democratic votes for governor, 2022 vs 2026: 3,553,656 to 5,230,789, a 47.2% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/04_Texas.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/04_Texas.png)
+
+Texas. Democratic votes for governor, 2022 vs 2026: 3,553,656 to 5,230,789, a 47.2% increase. 2026 figures unofficial.
+
+[![North Carolina. Democratic votes for U.S. Senate, 2022 vs 2026: 1,784,049 to 2,480,636, a 39.0% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/05_North_Carolina.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/05_North_Carolina.png)
 
 North Carolina. Democratic votes for U.S. Senate, 2022 vs 2026: 1,784,049 to 2,480,636, a 39.0% increase. 2026 figures unofficial.
 
-[![Virginia. Democratic votes for U.S. House, 2022 vs 2026: 1,572,296 to 2,156,783, a 37.2% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/04_Virginia.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/04_Virginia.png)
+[![South Carolina. Democratic votes for governor, 2022 vs 2026: 692,691 to 960,534, a 38.7% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/06_South_Carolina.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/06_South_Carolina.png)
+
+South Carolina. Democratic votes for governor, 2022 vs 2026: 692,691 to 960,534, a 38.7% increase. 2026 figures unofficial.
+
+[![Virginia. Democratic votes for U.S. House, 2022 vs 2026: 1,572,296 to 2,156,783, a 37.2% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/07_Virginia.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/07_Virginia.png)
 
 Virginia. Democratic votes for U.S. House, 2022 vs 2026: 1,572,296 to 2,156,783, a 37.2% increase. 2026 figures unofficial.
 
-[![California. Democratic votes for governor, 2022 vs 2026: 6,470,104 to 8,669,071, a 34.0% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/05_California.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/05_California.png)
+[![Nebraska. Democratic votes for governor, 2022 vs 2026: 242,006 to 328,305, a 35.7% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/08_Nebraska.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/08_Nebraska.png)
+
+Nebraska. Democratic votes for governor, 2022 vs 2026: 242,006 to 328,305, a 35.7% increase. 2026 figures unofficial.
+
+[![California. Democratic votes for governor, 2022 vs 2026: 6,470,104 to 8,669,071, a 34.0% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/09_California.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/09_California.png)
 
 California. Democratic votes for governor, 2022 vs 2026: 6,470,104 to 8,669,071, a 34.0% increase. 2026 figures unofficial.
 
-[![Florida. Democratic votes for governor, 2022 vs 2026: 3,106,313 to 4,030,579, a 29.8% increase. 2026 figures certified.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/06_Florida.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/06_Florida.png)
+[![Florida. Democratic votes for governor, 2022 vs 2026: 3,106,313 to 4,030,579, a 29.8% increase. 2026 figures certified.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/10_Florida.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/10_Florida.png)
 
 Florida. Democratic votes for governor, 2022 vs 2026: 3,106,313 to 4,030,579, a 29.8% increase. 2026 figures certified.
 
-[![Nevada. Democratic votes for governor, 2022 vs 2026: 481,991 to 568,433, a 17.9% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/07_Nevada.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/07_Nevada.png)
+[![Georgia. Democratic votes for governor, 2022 vs 2026: 1,813,673 to 2,273,914, a 25.4% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/11_Georgia.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/11_Georgia.png)
+
+Georgia. Democratic votes for governor, 2022 vs 2026: 1,813,673 to 2,273,914, a 25.4% increase. 2026 figures unofficial.
+
+[![Minnesota. Democratic votes for governor, 2022 vs 2026: 1,312,349 to 1,570,672, a 19.7% increase. 2026 figures unofficial (statewide SOS total; county-level 2026 votes still pending).](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/12_Minnesota.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/12_Minnesota.png)
+
+Minnesota. Democratic votes for governor, 2022 vs 2026: 1,312,349 to 1,570,672, a 19.7% increase. 2026 figures unofficial (statewide SOS total; county-level 2026 votes still pending).
+
+[![Nevada. Democratic votes for governor, 2022 vs 2026: 481,991 to 568,433, a 17.9% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/13_Nevada.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/13_Nevada.png)
 
 Nevada. Democratic votes for governor, 2022 vs 2026: 481,991 to 568,433, a 17.9% increase. 2026 figures unofficial.
 
-[![New Mexico. Democratic votes for governor, 2022 vs 2026: 370,168 to 416,372, a 12.5% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/08_New_Mexico.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/08_New_Mexico.png)
+[![New Mexico. Democratic votes for governor, 2022 vs 2026: 370,168 to 416,372, a 12.5% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/14_New_Mexico.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/14_New_Mexico.png)
 
 New Mexico. Democratic votes for governor, 2022 vs 2026: 370,168 to 416,372, a 12.5% increase. 2026 figures unofficial.
 
-[![Arizona. Democratic votes for governor, 2022 vs 2026: 1,287,891 to 1,434,824, an 11.4% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/09_Arizona.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/09_Arizona.png)
+[![Arizona. Democratic votes for governor, 2022 vs 2026: 1,287,891 to 1,434,824, a 11.4% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/15_Arizona.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/15_Arizona.png)
 
-Arizona. Democratic votes for governor, 2022 vs 2026: 1,287,891 to 1,434,824, an 11.4% increase. 2026 figures unofficial.
+Arizona. Democratic votes for governor, 2022 vs 2026: 1,287,891 to 1,434,824, a 11.4% increase. 2026 figures unofficial.
 
-[![Kansas. Democratic votes for governor, 2022 vs 2026: 499,849 to 551,243, a 10.3% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/10_Kansas.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/10_Kansas.png)
+[![Kansas. Democratic votes for governor, 2022 vs 2026: 499,849 to 551,243, a 10.3% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/16_Kansas.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/16_Kansas.png)
 
 Kansas. Democratic votes for governor, 2022 vs 2026: 499,849 to 551,243, a 10.3% increase. 2026 figures unofficial.
 
-[![Oklahoma. Democratic votes for governor, 2022 vs 2026: 481,904 to 514,776, a 6.8% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/11_Oklahoma.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/11_Oklahoma.png)
+[![Michigan. Democratic votes for governor, 2022 vs 2026: 2,430,505 to 2,613,240, a 7.5% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/17_Michigan.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/17_Michigan.png)
+
+Michigan. Democratic votes for governor, 2022 vs 2026: 2,430,505 to 2,613,240, a 7.5% increase. 2026 figures unofficial.
+
+[![Arkansas. Democratic votes for governor, 2022 vs 2026: 319,242 to 343,057, a 7.5% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/18_Arkansas.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/18_Arkansas.png)
+
+Arkansas. Democratic votes for governor, 2022 vs 2026: 319,242 to 343,057, a 7.5% increase. 2026 figures unofficial.
+
+[![Oklahoma. Democratic votes for governor, 2022 vs 2026: 481,904 to 514,776, a 6.8% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/19_Oklahoma.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/19_Oklahoma.png)
 
 Oklahoma. Democratic votes for governor, 2022 vs 2026: 481,904 to 514,776, a 6.8% increase. 2026 figures unofficial.
 
-[![South Dakota. Democratic votes for governor, 2022 vs 2026: 123,148 to 111,161, a 9.7% decrease. 2026 figures certified.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/12_South_Dakota.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/12_South_Dakota.png)
+[![Pennsylvania. Democratic votes for governor, 2022 vs 2026: 3,031,137 to 3,039,717, a 0.3% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/20_Pennsylvania.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/20_Pennsylvania.png)
+
+Pennsylvania. Democratic votes for governor, 2022 vs 2026: 3,031,137 to 3,039,717, a 0.3% increase. 2026 figures unofficial.
+
+[![South Dakota. Democratic votes for governor, 2022 vs 2026: 123,148 to 111,161, a 9.7% decrease. 2026 figures certified.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/display/21_South_Dakota.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/christmas/21_South_Dakota.png)
 
 South Dakota. Democratic votes for governor, 2022 vs 2026: 123,148 to 111,161, a 9.7% decrease. 2026 figures certified.
 
@@ -66,47 +102,83 @@ Purple is 2022; yellow is 2026.
 
 Iowa. Democratic votes for governor, 2022 vs 2026: 482,950 to 759,570, a 57.3% increase. 2026 figures unofficial.
 
-[![Louisiana. Democratic votes for U.S. Senate, 2022 vs 2026: 481,065 to 720,516, a 49.8% increase. The 2022 total combines five Democratic candidates. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/02_Louisiana.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/02_Louisiana.png)
+[![Ohio. Democratic votes for governor, 2022 vs 2026: 1,545,489 to 2,404,178, a 55.6% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/02_Ohio.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/02_Ohio.png)
+
+Ohio. Democratic votes for governor, 2022 vs 2026: 1,545,489 to 2,404,178, a 55.6% increase. 2026 figures unofficial.
+
+[![Louisiana. Democratic votes for U.S. Senate, 2022 vs 2026: 481,065 to 720,516, a 49.8% increase. The 2022 total combines five Democratic candidates. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/03_Louisiana.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/03_Louisiana.png)
 
 Louisiana. Democratic votes for U.S. Senate, 2022 vs 2026: 481,065 to 720,516, a 49.8% increase. The 2022 total combines five Democratic candidates. 2026 figures unofficial.
 
-[![North Carolina. Democratic votes for U.S. Senate, 2022 vs 2026: 1,784,049 to 2,480,636, a 39.0% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/03_North_Carolina.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/03_North_Carolina.png)
+[![Texas. Democratic votes for governor, 2022 vs 2026: 3,553,656 to 5,230,789, a 47.2% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/04_Texas.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/04_Texas.png)
+
+Texas. Democratic votes for governor, 2022 vs 2026: 3,553,656 to 5,230,789, a 47.2% increase. 2026 figures unofficial.
+
+[![North Carolina. Democratic votes for U.S. Senate, 2022 vs 2026: 1,784,049 to 2,480,636, a 39.0% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/05_North_Carolina.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/05_North_Carolina.png)
 
 North Carolina. Democratic votes for U.S. Senate, 2022 vs 2026: 1,784,049 to 2,480,636, a 39.0% increase. 2026 figures unofficial.
 
-[![Virginia. Democratic votes for U.S. House, 2022 vs 2026: 1,572,296 to 2,156,783, a 37.2% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/04_Virginia.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/04_Virginia.png)
+[![South Carolina. Democratic votes for governor, 2022 vs 2026: 692,691 to 960,534, a 38.7% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/06_South_Carolina.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/06_South_Carolina.png)
+
+South Carolina. Democratic votes for governor, 2022 vs 2026: 692,691 to 960,534, a 38.7% increase. 2026 figures unofficial.
+
+[![Virginia. Democratic votes for U.S. House, 2022 vs 2026: 1,572,296 to 2,156,783, a 37.2% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/07_Virginia.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/07_Virginia.png)
 
 Virginia. Democratic votes for U.S. House, 2022 vs 2026: 1,572,296 to 2,156,783, a 37.2% increase. 2026 figures unofficial.
 
-[![California. Democratic votes for governor, 2022 vs 2026: 6,470,104 to 8,669,071, a 34.0% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/05_California.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/05_California.png)
+[![Nebraska. Democratic votes for governor, 2022 vs 2026: 242,006 to 328,305, a 35.7% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/08_Nebraska.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/08_Nebraska.png)
+
+Nebraska. Democratic votes for governor, 2022 vs 2026: 242,006 to 328,305, a 35.7% increase. 2026 figures unofficial.
+
+[![California. Democratic votes for governor, 2022 vs 2026: 6,470,104 to 8,669,071, a 34.0% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/09_California.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/09_California.png)
 
 California. Democratic votes for governor, 2022 vs 2026: 6,470,104 to 8,669,071, a 34.0% increase. 2026 figures unofficial.
 
-[![Florida. Democratic votes for governor, 2022 vs 2026: 3,106,313 to 4,030,579, a 29.8% increase. 2026 figures certified.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/06_Florida.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/06_Florida.png)
+[![Florida. Democratic votes for governor, 2022 vs 2026: 3,106,313 to 4,030,579, a 29.8% increase. 2026 figures certified.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/10_Florida.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/10_Florida.png)
 
 Florida. Democratic votes for governor, 2022 vs 2026: 3,106,313 to 4,030,579, a 29.8% increase. 2026 figures certified.
 
-[![Nevada. Democratic votes for governor, 2022 vs 2026: 481,991 to 568,433, a 17.9% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/07_Nevada.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/07_Nevada.png)
+[![Georgia. Democratic votes for governor, 2022 vs 2026: 1,813,673 to 2,273,914, a 25.4% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/11_Georgia.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/11_Georgia.png)
+
+Georgia. Democratic votes for governor, 2022 vs 2026: 1,813,673 to 2,273,914, a 25.4% increase. 2026 figures unofficial.
+
+[![Minnesota. Democratic votes for governor, 2022 vs 2026: 1,312,349 to 1,570,672, a 19.7% increase. 2026 figures unofficial (statewide SOS total; county-level 2026 votes still pending).](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/12_Minnesota.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/12_Minnesota.png)
+
+Minnesota. Democratic votes for governor, 2022 vs 2026: 1,312,349 to 1,570,672, a 19.7% increase. 2026 figures unofficial (statewide SOS total; county-level 2026 votes still pending).
+
+[![Nevada. Democratic votes for governor, 2022 vs 2026: 481,991 to 568,433, a 17.9% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/13_Nevada.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/13_Nevada.png)
 
 Nevada. Democratic votes for governor, 2022 vs 2026: 481,991 to 568,433, a 17.9% increase. 2026 figures unofficial.
 
-[![New Mexico. Democratic votes for governor, 2022 vs 2026: 370,168 to 416,372, a 12.5% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/08_New_Mexico.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/08_New_Mexico.png)
+[![New Mexico. Democratic votes for governor, 2022 vs 2026: 370,168 to 416,372, a 12.5% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/14_New_Mexico.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/14_New_Mexico.png)
 
 New Mexico. Democratic votes for governor, 2022 vs 2026: 370,168 to 416,372, a 12.5% increase. 2026 figures unofficial.
 
-[![Arizona. Democratic votes for governor, 2022 vs 2026: 1,287,891 to 1,434,824, an 11.4% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/09_Arizona.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/09_Arizona.png)
+[![Arizona. Democratic votes for governor, 2022 vs 2026: 1,287,891 to 1,434,824, a 11.4% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/15_Arizona.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/15_Arizona.png)
 
-Arizona. Democratic votes for governor, 2022 vs 2026: 1,287,891 to 1,434,824, an 11.4% increase. 2026 figures unofficial.
+Arizona. Democratic votes for governor, 2022 vs 2026: 1,287,891 to 1,434,824, a 11.4% increase. 2026 figures unofficial.
 
-[![Kansas. Democratic votes for governor, 2022 vs 2026: 499,849 to 551,243, a 10.3% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/10_Kansas.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/10_Kansas.png)
+[![Kansas. Democratic votes for governor, 2022 vs 2026: 499,849 to 551,243, a 10.3% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/16_Kansas.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/16_Kansas.png)
 
 Kansas. Democratic votes for governor, 2022 vs 2026: 499,849 to 551,243, a 10.3% increase. 2026 figures unofficial.
 
-[![Oklahoma. Democratic votes for governor, 2022 vs 2026: 481,904 to 514,776, a 6.8% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/11_Oklahoma.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/11_Oklahoma.png)
+[![Michigan. Democratic votes for governor, 2022 vs 2026: 2,430,505 to 2,613,240, a 7.5% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/17_Michigan.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/17_Michigan.png)
+
+Michigan. Democratic votes for governor, 2022 vs 2026: 2,430,505 to 2,613,240, a 7.5% increase. 2026 figures unofficial.
+
+[![Arkansas. Democratic votes for governor, 2022 vs 2026: 319,242 to 343,057, a 7.5% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/18_Arkansas.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/18_Arkansas.png)
+
+Arkansas. Democratic votes for governor, 2022 vs 2026: 319,242 to 343,057, a 7.5% increase. 2026 figures unofficial.
+
+[![Oklahoma. Democratic votes for governor, 2022 vs 2026: 481,904 to 514,776, a 6.8% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/19_Oklahoma.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/19_Oklahoma.png)
 
 Oklahoma. Democratic votes for governor, 2022 vs 2026: 481,904 to 514,776, a 6.8% increase. 2026 figures unofficial.
 
-[![South Dakota. Democratic votes for governor, 2022 vs 2026: 123,148 to 111,161, a 9.7% decrease. 2026 figures certified.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/12_South_Dakota.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/12_South_Dakota.png)
+[![Pennsylvania. Democratic votes for governor, 2022 vs 2026: 3,031,137 to 3,039,717, a 0.3% increase. 2026 figures unofficial.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/20_Pennsylvania.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/20_Pennsylvania.png)
+
+Pennsylvania. Democratic votes for governor, 2022 vs 2026: 3,031,137 to 3,039,717, a 0.3% increase. 2026 figures unofficial.
+
+[![South Dakota. Democratic votes for governor, 2022 vs 2026: 123,148 to 111,161, a 9.7% decrease. 2026 figures certified.](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/display/21_South_Dakota.png)](https://raw.githubusercontent.com/wiki/mbenson8989/Election-Integrity-Research/images/resources/purple-yellow/21_South_Dakota.png)
 
 South Dakota. Democratic votes for governor, 2022 vs 2026: 123,148 to 111,161, a 9.7% decrease. 2026 figures certified.
 
